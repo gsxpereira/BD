@@ -6,7 +6,7 @@ Relational database for an event management platform, modelled and implemented i
 
 Group 23, BSc in Computer Science, University of Minho:
 
-- Gonçalo Pereira ([@pereiravp](https://github.com/pereiravp))
+- Gonçalo Pereira ([@gsxpereira](https://github.com/pereiravp))
 - David Mimoso ([@davidmimoso](https://github.com/davidmimoso))
 - João Paulo ([@jotapaulo9](https://github.com/jotapaulo9))
 - João Pontes ([@juanuanuan](https://github.com/juanuanuan))
